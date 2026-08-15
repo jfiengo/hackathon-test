@@ -5,9 +5,11 @@ const PRODUCTS = {
     price: 148,
     category: "iron",
     blurb: "10-inch · pre-seasoned iron",
+    description:
+      "Cast in a single pour and seasoned over oak in the back room on Commercial Street. The 10-inch holds a weeknight steak or a Saturday egg without fuss. Wipe, oil, and it will darken with use.",
     image:
       "https://images.unsplash.com/photo-1493770348161-369560ae357d?w=800&q=80&auto=format&fit=crop",
-        alt: "Breakfast spread with skillet-cooked food",
+    alt: "Breakfast spread with skillet-cooked food",
   },
   "hearth-dutch": {
     id: "hearth-dutch",
@@ -15,6 +17,8 @@ const PRODUCTS = {
     price: 225,
     category: "iron",
     blurb: "5.5 qt · enamel-lined iron",
+    description:
+      "A 5.5-quart pot with an enamel lining that can take a braise, a loaf, or a pot of beans for more than four. The lid sits heavy; the heat stays even. Hand-wash and leave it on the stove—it is meant to live there.",
     image:
       "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80&auto=format&fit=crop",
     alt: "Dutch oven with a seared roast",
@@ -25,6 +29,8 @@ const PRODUCTS = {
     price: 92,
     category: "table",
     blurb: "Set of four · stoneware",
+    description:
+      "Thrown in Rockland and glazed in the tide-pool gray we mixed one March and never changed. Four bowls that go from oven to picnic table. A chip is a mark, not a reason to retire them.",
     image:
       "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80&auto=format&fit=crop",
     alt: "Stacked handmade ceramic bowls",
@@ -35,6 +41,8 @@ const PRODUCTS = {
     price: 78,
     category: "table",
     blurb: "Maple · juice groove",
+    description:
+      "Hard maple with a juice groove that actually catches what you cut. Oil it when it looks thirsty. One good board and one good knife is enough for most kitchens.",
     image:
       "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=800&q=80&auto=format&fit=crop",
     alt: "Ceramic bowls on a wooden board",
@@ -45,6 +53,8 @@ const PRODUCTS = {
     price: 64,
     category: "linen",
     blurb: "Natural flax · adjustable",
+    description:
+      "Natural flax from a mill twenty minutes inland, cut with an adjustable strap that does not fight you. It softens instead of pilling. Tie it on and cook.",
     image:
       "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80&auto=format&fit=crop",
     alt: "Linen kitchen textiles in a bright workspace",
@@ -55,6 +65,8 @@ const PRODUCTS = {
     price: 36,
     category: "linen",
     blurb: "Set of two · washed linen",
+    description:
+      "A pair of washed-linen towels that dry glass without leaving lint. They come in already broken in. Hang them by the sink and they will look used, which is the point.",
     image:
       "https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=800&q=80&auto=format&fit=crop",
     alt: "Kitchen linens in a sunlit room",
@@ -65,6 +77,8 @@ const PRODUCTS = {
     price: 18,
     category: "pantry",
     blurb: "8 oz · cold-smoked flakes",
+    description:
+      "Eight ounces of cold-smoked flakes from the harbor side of the peninsula. Finish a roast or a tomato with a pinch. Keep the jar by the stove, not in a cupboard you forget.",
     image:
       "https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=800&q=80&auto=format&fit=crop",
     alt: "Olive oil and pantry ingredients",
@@ -75,6 +89,8 @@ const PRODUCTS = {
     price: 32,
     category: "pantry",
     blurb: "40-hour burn · unscented",
+    description:
+      "Poured in the shop from local beeswax, unscented so it does not argue with dinner. A forty-hour burn for the table or the counter. Trim the wick and let it work.",
     image:
       "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80&auto=format&fit=crop",
     alt: "Warm shop interior",
@@ -267,7 +283,8 @@ function renderCatalog() {
           <a href="#${product.id}">
             <img src="${product.image}" alt="${product.alt}" />
             <h3>${product.name}</h3>
-            <p>${product.blurb}</p>
+            <p class="product-card__blurb">${product.blurb}</p>
+            <p class="product-card__desc">${product.description}</p>
           </a>
           <div class="product-card__meta">
             <span>${money(product.price)}</span>
