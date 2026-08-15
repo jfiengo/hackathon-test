@@ -190,9 +190,19 @@ address {
   font-size: 1.2rem;
 }
 
-.logo svg {
+.logo svg,
+.logo img {
   width: 28px;
   height: 28px;
+}
+
+.hero__logo {
+  margin: 0 0 1rem;
+}
+
+.hero__logo img {
+  width: 48px;
+  height: 48px;
 }
 
 .header-end {
