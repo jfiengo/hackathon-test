@@ -425,7 +425,7 @@ address {
 }
 
 .product-grid--shop {
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 }
 
 .product-card a {
@@ -444,10 +444,18 @@ address {
   margin-bottom: 0.15rem;
 }
 
-.product-card p {
+.product-card p,
+.product-card__blurb {
   color: var(--ink-soft);
   font-size: 0.92rem;
   margin: 0;
+}
+
+.product-card__desc {
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin: 0.45rem 0 0;
 }
 
 .product-card__meta {
