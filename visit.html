@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit — Harbor &amp; Hearth</title>
+    <meta
+      name="description"
+      content="Visit Harbor & Hearth at 14 Commercial Street, Port Meridian, Maine. Hours, parking, and a note from the shop."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-include="header"></div>
+
+    <main id="main" class="page">
+      <header class="page-hero">
+        <p class="eyebrow">The storefront</p>
+        <h1>Come in. The kettle is usually on.</h1>
+        <p class="lede">
+          We are a two-room shop on the harbor side of Commercial Street. Pans
+          on the left, linen on the right, workshop through the back door.
+        </p>
+      </header>
+
+      <section class="visit-grid">
+        <img
+          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1400&q=80&auto=format&fit=crop"
+          alt="Tree-lined path toward water, standing in for the walk to the harbor shop"
+        />
+        <div class="visit-details">
+          <h2>Hours</h2>
+          <dl class="hours">
+            <div>
+              <dt>Tuesday – Friday</dt>
+              <dd>10:00 – 6:00</dd>
+            </div>
+            <div>
+              <dt>Saturday – Sunday</dt>
+              <dd>9:00 – 5:00</dd>
+            </div>
+            <div>
+              <dt>Monday</dt>
+              <dd>Closed · workshop day</dd>
+            </div>
+          </dl>
+          <h2>Address</h2>
+          <address>
+            Harbor &amp; Hearth<br />
+            14 Commercial Street<br />
+            Port Meridian, ME 04841
+          </address>
+          <p>
+            Street parking along the harbor. The shop is two doors down from
+            the ferry office. Call ahead if you are bringing a pan in for
+            repair: (207) 555-0148.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-block">
+        <div>
+          <p class="eyebrow">Write to us</p>
+          <h2>Questions, repairs, and wholesale.</h2>
+          <p>
+            This is a demonstration shop, so the form stays on this page. In a
+            real storefront it would land in Mara’s inbox.
+          </p>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" required autocomplete="name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn--primary" type="submit">Send the note</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <div data-include="footer"></div>
+    <div data-include="cart"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

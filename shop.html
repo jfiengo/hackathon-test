@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — Harbor &amp; Hearth</title>
+    <meta
+      name="description"
+      content="Shop Harbor & Hearth cookware, stoneware, and linen. Skillets, dutch ovens, bowls, and pantry goods from Port Meridian, Maine."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div data-include="header"></div>
+
+    <main id="main" class="page">
+      <header class="page-hero">
+        <p class="eyebrow">The shop</p>
+        <h1>Everything for the coastal kitchen.</h1>
+        <p class="lede">
+          Four collections, finished in small runs. Filter by what you cook
+          with, not by trend.
+        </p>
+      </header>
+
+      <div class="shop-toolbar" role="tablist" aria-label="Product collections">
+        <button type="button" class="chip is-active" data-filter="all" role="tab" aria-selected="true">
+          All
+        </button>
+        <button type="button" class="chip" data-filter="iron" role="tab" aria-selected="false">
+          Iron
+        </button>
+        <button type="button" class="chip" data-filter="table" role="tab" aria-selected="false">
+          Table
+        </button>
+        <button type="button" class="chip" data-filter="linen" role="tab" aria-selected="false">
+          Linen
+        </button>
+        <button type="button" class="chip" data-filter="pantry" role="tab" aria-selected="false">
+          Pantry
+        </button>
+      </div>
+
+      <ul class="product-grid product-grid--shop" id="catalog"></ul>
+    </main>
+
+    <div data-include="footer"></div>
+    <div data-include="cart"></div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Harbor and Hearth">
+  <rect width="32" height="32" fill="#1c1917"/>
+  <path d="M6 20c4-7 16-7 20 0" fill="none" stroke="#e8dcc8" stroke-width="1.6"/>
+  <path d="M16 9v6" stroke="#b85c38" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M13.5 13.5 16 11l2.5 2.5" fill="none" stroke="#b85c38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
