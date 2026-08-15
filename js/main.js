@@ -5,9 +5,11 @@ const PRODUCTS = {
     price: 148,
     category: "iron",
     blurb: "10-inch · pre-seasoned iron",
+    description:
+      "A 10-inch pre-seasoned cast-iron skillet finished in the shop back room over oak. Built for a weeknight sear and Sunday eggs; it holds heat on a drafty coastal stove. Wipe, dry, and oil after use — do not soak.",
     image:
       "https://images.unsplash.com/photo-1493770348161-369560ae357d?w=800&q=80&auto=format&fit=crop",
-        alt: "Breakfast spread with skillet-cooked food",
+    alt: "Breakfast spread with skillet-cooked food",
   },
   "hearth-dutch": {
     id: "hearth-dutch",
@@ -15,6 +17,8 @@ const PRODUCTS = {
     price: 225,
     category: "iron",
     blurb: "5.5 qt · enamel-lined iron",
+    description:
+      "A 5.5-quart enamel-lined iron pot for stews, bread, and a table of four or more. The enamel needs no seasoning; use low-to-medium heat and wood or silicone tools. Oven-safe; avoid thermal shock from a cold rinse.",
     image:
       "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80&auto=format&fit=crop",
     alt: "Dutch oven with a seared roast",
@@ -25,6 +29,8 @@ const PRODUCTS = {
     price: 92,
     category: "table",
     blurb: "Set of four · stoneware",
+    description:
+      "A set of four stoneware bowls thrown in Rockland and glazed in the tide-pool gray mixed on a March afternoon. Oven-to-table for soup, grain, or a picnic on the rocks. Dishwasher-safe; skip sudden temperature swings.",
     image:
       "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800&q=80&auto=format&fit=crop",
     alt: "Stacked handmade ceramic bowls",
@@ -35,6 +41,8 @@ const PRODUCTS = {
     price: 78,
     category: "table",
     blurb: "Maple · juice groove",
+    description:
+      "Hard maple with a juice groove, sized for one good knife and a small Port Meridian counter. Oil with food-grade mineral oil; hand-wash and dry upright. Keep it out of the dishwasher.",
     image:
       "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=800&q=80&auto=format&fit=crop",
     alt: "Ceramic bowls on a wooden board",
@@ -45,6 +53,8 @@ const PRODUCTS = {
     price: 64,
     category: "linen",
     blurb: "Natural flax · adjustable",
+    description:
+      "Natural flax from a mill twenty minutes inland of Port Meridian, with an adjustable neck and long ties. Softens with washing; cut for shop work and home cooking. Machine-wash cold and line-dry.",
     image:
       "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80&auto=format&fit=crop",
     alt: "Linen kitchen textiles in a bright workspace",
@@ -55,6 +65,8 @@ const PRODUCTS = {
     price: 36,
     category: "linen",
     blurb: "Set of two · washed linen",
+    description:
+      "A set of two washed-linen tea towels that dry glass without lint. Hang them by the stove; they improve with use. Machine-wash and skip the fabric softener so the flax keeps its tooth.",
     image:
       "https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=800&q=80&auto=format&fit=crop",
     alt: "Kitchen linens in a sunlit room",
@@ -65,6 +77,8 @@ const PRODUCTS = {
     price: 18,
     category: "pantry",
     blurb: "8 oz · cold-smoked flakes",
+    description:
+      "Eight ounces of cold-smoked sea flakes packed on Commercial Street. Finish roasted fish, eggs, or a tomato salad — this is not a cooking salt. Keep the tin sealed and dry.",
     image:
       "https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=800&q=80&auto=format&fit=crop",
     alt: "Olive oil and pantry ingredients",
@@ -75,6 +89,8 @@ const PRODUCTS = {
     price: 32,
     category: "pantry",
     blurb: "40-hour burn · unscented",
+    description:
+      "Unscented shop beeswax with about forty hours of burn, the same wax that still scents the storefront. Trim the wick and let the first melt pool reach the rim so it burns evenly.",
     image:
       "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80&auto=format&fit=crop",
     alt: "Warm shop interior",
@@ -267,8 +283,9 @@ function renderCatalog() {
           <a href="#${product.id}">
             <img src="${product.image}" alt="${product.alt}" />
             <h3>${product.name}</h3>
-            <p>${product.blurb}</p>
+            <p class="product-card__blurb">${product.blurb}</p>
           </a>
+          <p class="product-card__description">${product.description}</p>
           <div class="product-card__meta">
             <span>${money(product.price)}</span>
             <button type="button" class="btn btn--small" data-add="${product.id}">Add to cart</button>
