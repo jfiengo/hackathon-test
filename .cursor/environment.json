@@ -1,0 +1,11 @@
+{
+  "name": "hackathon-test",
+  "install": "corepack enable && pnpm install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "pnpm dev"
+    }
+  ],
+  "ports": [5173]
+}
